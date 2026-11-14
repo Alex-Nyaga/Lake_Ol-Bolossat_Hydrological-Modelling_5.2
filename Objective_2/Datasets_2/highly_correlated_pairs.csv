@@ -1,0 +1,8 @@
+"var1","var2","r"
+"Developed","Planted_Cultivated",0.991
+"Forest","Planted_Cultivated",0.971
+"NDVI_mean","Herbaceous",-0.967
+"NDVI_mean","MNDWI_mean",0.952
+"MNDWI_mean","Developed",0.941
+"Developed","Forest",0.941
+"Herbaceous","Flooded_area_km2",-0.901
