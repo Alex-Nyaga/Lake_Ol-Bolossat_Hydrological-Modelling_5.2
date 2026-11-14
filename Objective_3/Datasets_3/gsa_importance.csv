@@ -1,0 +1,28 @@
+"Target","Variable","Sobol_total","Share_pct"
+"Lake area","Precipitation",0.009,0.6
+"Lake area","Temperature",0.007,0.5
+"Lake area","PET",0.006,0.4
+"Lake area","NDVI",0.177,12.8
+"Lake area","Developed",0.742,53.7
+"Lake area","Barren",0.085,6.2
+"Lake area","Forest",0.083,6
+"Lake area","Herbaceous",0.162,11.7
+"Lake area","Cropland",0.112,8.1
+"Depth","Precipitation",0.003,0.2
+"Depth","Temperature",0.022,1.2
+"Depth","PET",0.048,2.6
+"Depth","NDVI",0.591,32.6
+"Depth","Developed",0.249,13.7
+"Depth","Barren",0.058,3.2
+"Depth","Forest",0.56,30.9
+"Depth","Herbaceous",0.144,8
+"Depth","Cropland",0.137,7.5
+"Discharge","Precipitation",0.333,18.1
+"Discharge","Temperature",0.392,21.3
+"Discharge","PET",0.051,2.8
+"Discharge","NDVI",0.116,6.3
+"Discharge","Developed",0.455,24.8
+"Discharge","Barren",0.136,7.4
+"Discharge","Forest",0.135,7.4
+"Discharge","Herbaceous",0.106,5.8
+"Discharge","Cropland",0.112,6.1

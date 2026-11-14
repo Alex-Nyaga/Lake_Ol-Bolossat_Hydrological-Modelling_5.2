@@ -1,0 +1,28 @@
+"Target","Variable","Mean_abs_SHAP","Share_pct"
+"Lake area","Precipitation",0.6922,3.2
+"Lake area","Temperature",0.2544,1.2
+"Lake area","PET",0.4822,2.2
+"Lake area","NDVI",2.6344,12.3
+"Lake area","Developed",9.9914,46.5
+"Lake area","Barren",2.2399,10.4
+"Lake area","Forest",0.6104,2.8
+"Lake area","Herbaceous",2.893,13.5
+"Lake area","Cropland",1.6766,7.8
+"Depth","Precipitation",0.0167,1
+"Depth","Temperature",0.0124,0.8
+"Depth","PET",0.0159,1
+"Depth","NDVI",0.6234,39
+"Depth","Developed",0.1216,7.6
+"Depth","Barren",0.0916,5.7
+"Depth","Forest",0.3823,23.9
+"Depth","Herbaceous",0.2399,15
+"Depth","Cropland",0.0954,6
+"Discharge","Precipitation",0.2353,8.6
+"Discharge","Temperature",0.2537,9.3
+"Discharge","PET",0.097,3.5
+"Discharge","NDVI",0.3755,13.7
+"Discharge","Developed",1.0714,39.2
+"Discharge","Barren",0.1267,4.6
+"Discharge","Forest",0.3056,11.2
+"Discharge","Herbaceous",0.0998,3.7
+"Discharge","Cropland",0.1677,6.1
